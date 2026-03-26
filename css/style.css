@@ -1,0 +1,176 @@
+@import url(https://fonts.googleapis.com/css2?family=Be+Vietnam:wght@100;200;300;400;500;600;800&display=swap);
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Be Vietnam", sans-serif;
+  scrollbar-width: none;
+}
+
+.container {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.selection {
+  position: relative;
+  background-image: url("../image/Background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 693px;
+}
+
+.selection-top {
+  padding-top: 93px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.selection-top p {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.selection-top h2 {
+  color: white;
+  font-size: 44px;
+  font-weight: 600;
+  max-width: 551px;
+  width: 100%;
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 22px;
+}
+
+.selection-btn-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 36px;
+  background-color: #f4f5f8;
+  max-width: 274px;
+  width: 100%;
+  min-height: 50px;
+  border-radius: 200px;
+  padding: 6px 8px;
+  box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.5);
+}
+
+.selection-btn-box button:nth-child(1) {
+  background-color: #36b864;
+  max-width: 123px;
+  width: 100%;
+  min-height: 38px;
+  border-radius: 22px;
+  border: none;
+  font-size: 20px;
+  font-weight: 550;
+  color: white;
+  padding-bottom: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.selection-btn-box button:nth-child(2) {
+  background-color: #ffffff;
+  max-width: 123px;
+  width: 100%;
+  min-height: 38px;
+  border-radius: 22px;
+  border: none;
+  font-size: 20px;
+  font-weight: 550;
+  color: rgb(0, 0, 0);
+  padding-bottom: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+.selection-card {
+  max-width: 370px;
+  width: 100%;
+  min-height: 605px;
+  background-color: white;
+  padding: 30px 45px;
+  border-radius: 20px;
+}
+
+.selection-card_title {
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.selection-card_in-box {
+  background-color: #36b864;
+  max-width: 280px;
+  width: 100%;
+  min-height: 78px;
+  padding: 20px 40px;
+  border-radius: 10px;
+  margin-bottom: 36px;
+}
+
+.selection-card_in-box h3 {
+  font-size: 32px;
+  color: white;
+}
+.selection-card_in-box h3 > span {
+  font-size: 16px;
+  font-weight: 400;
+}
+.selection-card ul {
+  display: grid;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.selection-card ul > li {
+  color: #666666;
+  list-style: disc;
+  font-size: 16px;
+}
+
+.selection-card button {
+  max-width: 300px;
+  width: 100%;
+  min-height: 60px;
+  border-radius: 6px;
+  border: 2px solid #666666;
+  font-size: 16px;
+  background: transparent;
+}
+
+.selection-bottom {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+.selection-card:nth-child(2) button {
+  background-color: #36b864;
+  border: none;
+  font-weight: 550;
+  color: white;
+}
+
+.selection-bottom {
+  position: absolute;
+  top: 50%;
+  left: 13%;
+  max-width: 1170px;
+  width: 100%;
+}
